@@ -1,0 +1,15 @@
+[package]
+name = "ds-connector"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Multi-engine data source connectors"
+
+[dependencies]
+ds-core = { workspace = true }
+rusqlite = { workspace = true }
+mysql = { workspace = true }
+postgres = { workspace = true }
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+serde = { workspace = true }
+serde_json = { workspace = true }

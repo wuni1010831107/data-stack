@@ -1,0 +1,17 @@
+[package]
+name = "ds-auth"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "OAuth 2.1 resource-server building blocks: OIDC discovery, JWKS cache, JWT verification and the PKCE login flow"
+
+[dependencies]
+ds-core = { workspace = true }
+ds-store = { workspace = true }
+jsonwebtoken = { version = "12", default-features = false, features = ["rust_crypto", "use_pem"] }
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+base64 = "0.22"
+sha2 = { workspace = true }
+uuid = { workspace = true }

@@ -1,0 +1,15 @@
+[package]
+name = "ds-store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "SQLite persistence layer for the data-stack platform"
+
+[dependencies]
+ds-core = { workspace = true }
+rusqlite = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+# PostgreSQL client: only the migration runner uses it today (production dialect).
+postgres = { workspace = true }

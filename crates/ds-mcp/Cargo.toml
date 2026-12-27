@@ -1,0 +1,12 @@
+[package]
+name = "ds-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MCP server exposing the data platform as tools"
+
+[dependencies]
+ds-core = { workspace = true }
+ds-service = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

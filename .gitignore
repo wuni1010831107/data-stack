@@ -1,0 +1,22 @@
+# Rust build output
+/target/
+**/*.rs.bk
+
+# Local cargo home (vendored registry cache, not source)
+/.cargo-home/
+
+# Scratch space: local databases, exports, experiments
+/.tmp/
+
+# Local SQLite databases created by `ds serve --db data-stack.db`
+*.db
+*.db-shm
+*.db-wal
+
+# macOS
+.DS_Store
+
+# Editor / tooling
+.idea/
+.vscode/
+*.swp
